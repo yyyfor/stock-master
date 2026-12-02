@@ -1,13 +1,13 @@
 {
   "tencent": {
-    "price": 359.20001220703125,
-    "change_pct": 2.045458013361151,
-    "market_cap": "$3234B",
-    "pe_ratio": 10.764661,
+    "price": 345.0,
+    "change_pct": -1.4285714285714286,
+    "market_cap": "$3106B",
+    "pe_ratio": 10.339108,
     "technical_rating": "Hold",
-    "rsi": 23.31512654790565,
-    "volatility": 44.89170217064101,
-    "52w_high": 453.0,
+    "rsi": 24.380958193824412,
+    "volatility": 34.16227971519938,
+    "52w_high": 451.6000061035156,
     "52w_low": 337.3999938964844,
     "source": {
       "quote": "yfinance",
@@ -20,16 +20,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-11-30T10:28:43.081802"
+    "last_verified_at": "2026-12-02T23:17:25.774513"
   },
   "alibaba": {
-    "price": 89.0,
-    "change_pct": 0.7927484983572177,
-    "market_cap": "$1771B",
-    "pe_ratio": 9.925009,
+    "price": 86.69999694824219,
+    "change_pct": -0.7441345589393229,
+    "market_cap": "$1725B",
+    "pe_ratio": 9.66852,
     "technical_rating": "Sell",
-    "rsi": 31.36094647843578,
-    "volatility": 60.328876631663164,
+    "rsi": 37.45582095780972,
+    "volatility": 49.62745577479978,
     "52w_high": 114.80000305175781,
     "52w_low": 80.55000305175781,
     "source": {
@@ -43,16 +43,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-11-30T10:28:46.340796"
+    "last_verified_at": "2026-12-02T23:17:29.203095"
   },
   "xiaomi": {
-    "price": 26.719999313354492,
-    "change_pct": -3.884891918508733,
-    "market_cap": "$687B",
-    "pe_ratio": 18.405966,
+    "price": 24.920000076293945,
+    "change_pct": -2.883865064374875,
+    "market_cap": "$640B",
+    "pe_ratio": 17.483013,
     "technical_rating": "Hold",
-    "rsi": 26.225483206683194,
-    "volatility": 49.455056512795096,
+    "rsi": 22.912203337288943,
+    "volatility": 37.53134756302017,
     "52w_high": 31.299999237060547,
     "52w_low": 23.65999984741211,
     "source": {
@@ -66,16 +66,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-11-30T10:28:49.603254"
+    "last_verified_at": "2026-12-02T23:17:32.576386"
   },
   "meituan": {
-    "price": 69.05000305175781,
-    "change_pct": 1.7686140082883224,
-    "market_cap": "$426B",
-    "pe_ratio": 14.67589,
+    "price": 66.5,
+    "change_pct": 0.5290982102005983,
+    "market_cap": "$410B",
+    "pe_ratio": 16.39036,
     "technical_rating": "Sell",
-    "rsi": 37.17694521488348,
-    "volatility": 56.49337792583946,
+    "rsi": 38.80000305175781,
+    "volatility": 51.0654861841916,
     "52w_high": 81.75,
     "52w_low": 61.45000076293945,
     "source": {
@@ -89,7 +89,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-11-30T10:28:52.862109"
+    "last_verified_at": "2026-12-02T23:17:36.212679"
   },
   "baidu": {
     "price": 128.2,
@@ -138,13 +138,13 @@
     "last_verified_at": "2026-05-22T09:49:10.990736"
   },
   "hsbc": {
-    "price": 130.5,
-    "change_pct": 0.4618984847634113,
-    "market_cap": "$2229B",
-    "pe_ratio": 8.798659,
+    "price": 130.8000030517578,
+    "change_pct": 0.6928477271451169,
+    "market_cap": "$2234B",
+    "pe_ratio": 8.814877,
     "technical_rating": "Hold",
-    "rsi": 19.52386869041365,
-    "volatility": 29.66101794978669,
+    "rsi": 25.12571213875492,
+    "volatility": 25.529937259950312,
     "52w_high": 167.4771270751953,
     "52w_low": 128.39999389648438,
     "source": {
@@ -158,7 +158,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-11-30T10:28:56.191030"
+    "last_verified_at": "2026-12-02T23:17:39.693507"
   },
   "hk3033": {
     "price": 3.5920000076293945,
