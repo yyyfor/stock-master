@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T15:55:21.035185",
+  "timestamp": "2026-12-11T17:04:09.308460",
   "companies": {
     "tencent": {
       "price": 349.3999938964844,
@@ -112,7 +112,9 @@
         "volatility": "Annualized volatility 36.1% with ATR 3.2%.",
         "derivative": "Expected daily move HK$7.95; support HK$334.40, resistance HK$390.40."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for tencent",
+      "last_attempt_at": "2026-12-11T17:02:06.016917"
     },
     "alibaba": {
       "price": 85.30000305175781,
@@ -225,7 +227,9 @@
         "volatility": "Annualized volatility 43.0% with ATR 4.1%.",
         "derivative": "Expected daily move HK$2.31; support HK$80.55, resistance HK$90.55."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for alibaba",
+      "last_attempt_at": "2026-12-11T17:02:30.749360"
     },
     "xiaomi": {
       "price": 24.280000686645508,
@@ -339,7 +343,9 @@
         "volatility": "Annualized volatility 38.1% with ATR 5.2%.",
         "derivative": "Expected daily move HK$0.58; support HK$24.02, resistance HK$29.70."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for xiaomi",
+      "last_attempt_at": "2026-12-11T17:02:55.321228"
     },
     "meituan": {
       "price": 67.75,
@@ -454,7 +460,9 @@
         "volatility": "Annualized volatility 48.0% with ATR 5.1%.",
         "derivative": "Expected daily move HK$2.05; support HK$61.45, resistance HK$71.55."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for meituan",
+      "last_attempt_at": "2026-12-11T17:03:19.952757"
     },
     "baidu": {
       "price": 128.2,
@@ -797,7 +805,9 @@
         "volatility": "Annualized volatility 19.4% with ATR 2.0%.",
         "derivative": "Expected daily move HK$1.56; support HK$127.50, resistance HK$140.50."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for hsbc",
+      "last_attempt_at": "2026-12-11T17:03:44.604616"
     },
     "hk3033": {
       "price": 3.4760000705718994,
@@ -926,7 +936,9 @@
         "volatility": "Annualized volatility 33.3% with ATR 3.5%.",
         "derivative": "Expected daily move HK$0.07; support HK$3.31, resistance HK$3.73."
       },
-      "stale": false
+      "stale": true,
+      "stale_reason": "live fetch failed: Missing base market data for hk3033",
+      "last_attempt_at": "2026-12-11T17:04:09.292498"
     }
   },
   "schema_version": "v1"
