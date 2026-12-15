@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T16:18:57.034941",
+  "timestamp": "2026-12-15T20:52:41.026437",
   "companies": {
     "tencent": {
       "price": 349.3999938964844,
@@ -114,7 +114,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for tencent",
-      "last_attempt_at": "2026-12-14T16:16:47.556613"
+      "last_attempt_at": "2026-12-15T20:50:34.643640"
     },
     "alibaba": {
       "price": 85.30000305175781,
@@ -229,7 +229,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for alibaba",
-      "last_attempt_at": "2026-12-14T16:17:13.417050"
+      "last_attempt_at": "2026-12-15T20:50:59.907338"
     },
     "xiaomi": {
       "price": 24.280000686645508,
@@ -345,7 +345,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for xiaomi",
-      "last_attempt_at": "2026-12-14T16:17:39.487255"
+      "last_attempt_at": "2026-12-15T20:51:25.300770"
     },
     "meituan": {
       "price": 67.75,
@@ -462,7 +462,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for meituan",
-      "last_attempt_at": "2026-12-14T16:18:05.154372"
+      "last_attempt_at": "2026-12-15T20:51:50.492229"
     },
     "baidu": {
       "price": 128.2,
@@ -807,7 +807,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for hsbc",
-      "last_attempt_at": "2026-12-14T16:18:31.283345"
+      "last_attempt_at": "2026-12-15T20:52:15.820348"
     },
     "hk3033": {
       "price": 3.4760000705718994,
@@ -938,7 +938,7 @@
       },
       "stale": true,
       "stale_reason": "live fetch failed: Missing base market data for hk3033",
-      "last_attempt_at": "2026-12-14T16:18:57.018892"
+      "last_attempt_at": "2026-12-15T20:52:41.006454"
     }
   },
   "schema_version": "v1"
