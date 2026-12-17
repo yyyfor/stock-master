@@ -1,12 +1,12 @@
 {
   "tencent": {
-    "price": 342.3999938964844,
-    "change_pct": -0.8685582087471296,
-    "market_cap": "$3083B",
-    "pe_ratio": 10.262907,
+    "price": 342.6000061035156,
+    "change_pct": 0.05841478113218613,
+    "market_cap": "$3084B",
+    "pe_ratio": 10.268903,
     "technical_rating": "Sell",
-    "rsi": 50.91383406327178,
-    "volatility": 25.802176261274308,
+    "rsi": 42.85714948275502,
+    "volatility": 25.419819714234247,
     "52w_high": 451.6000061035156,
     "52w_low": 334.3999938964844,
     "source": {
@@ -20,16 +20,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-16T12:49:45.590396"
+    "last_verified_at": "2026-12-17T07:42:06.007626"
   },
   "alibaba": {
-    "price": 82.0999984741211,
-    "change_pct": -1.970151075676306,
-    "market_cap": "$1635B",
-    "pe_ratio": 9.155542,
-    "technical_rating": "Sell",
-    "rsi": 48.95287550305076,
-    "volatility": 34.873413687961836,
+    "price": 81.94999694824219,
+    "change_pct": -0.1827058814455259,
+    "market_cap": "$1632B",
+    "pe_ratio": 9.138814,
+    "technical_rating": "Hold",
+    "rsi": 26.394023998847373,
+    "volatility": 32.54258232767049,
     "52w_high": 114.80000305175781,
     "52w_low": 80.55000305175781,
     "source": {
@@ -43,16 +43,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-16T12:49:48.946845"
+    "last_verified_at": "2026-12-17T07:42:09.490813"
   },
   "xiaomi": {
-    "price": 24.639999389648438,
-    "change_pct": -1.8326732463354398,
-    "market_cap": "$633B",
-    "pe_ratio": 17.35812,
-    "technical_rating": "Sell",
-    "rsi": 38.388615203337224,
-    "volatility": 39.65133743635563,
+    "price": 24.219999313354492,
+    "change_pct": -1.7045458064028705,
+    "market_cap": "$622B",
+    "pe_ratio": 17.062243,
+    "technical_rating": "Hold",
+    "rsi": 26.631847999711155,
+    "volatility": 38.86012129916164,
     "52w_high": 31.299999237060547,
     "52w_low": 23.65999984741211,
     "source": {
@@ -66,16 +66,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-16T12:49:52.352215"
+    "last_verified_at": "2026-12-17T07:42:12.762736"
   },
   "meituan": {
-    "price": 68.94999694824219,
-    "change_pct": -2.129169716078216,
-    "market_cap": "$425B",
-    "pe_ratio": 17.160952,
+    "price": 68.1500015258789,
+    "change_pct": -1.1602544710245652,
+    "market_cap": "$420B",
+    "pe_ratio": 16.961842,
     "technical_rating": "Hold",
-    "rsi": 62.88657993703631,
-    "volatility": 51.00777319521569,
+    "rsi": 50.75377587618154,
+    "volatility": 50.851093095479015,
     "52w_high": 80.4000015258789,
     "52w_low": 61.45000076293945,
     "source": {
@@ -89,7 +89,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-16T12:49:55.703466"
+    "last_verified_at": "2026-12-17T07:42:16.023805"
   },
   "baidu": {
     "price": 128.2,
@@ -138,15 +138,15 @@
     "last_verified_at": "2026-05-22T09:49:10.990736"
   },
   "hsbc": {
-    "price": 118.69999694824219,
-    "change_pct": -2.625106265447724,
-    "market_cap": "$2026B",
-    "pe_ratio": 7.9994326,
+    "price": 117.30000305175781,
+    "change_pct": -1.1794388647666325,
+    "market_cap": "$2002B",
+    "pe_ratio": 7.905084,
     "technical_rating": "Hold",
-    "rsi": 26.108403451038868,
-    "volatility": 22.025088029612753,
+    "rsi": 18.81192269690625,
+    "volatility": 20.141940959614963,
     "52w_high": 161.5088653564453,
-    "52w_low": 118.69999694824219,
+    "52w_low": 117.30000305175781,
     "source": {
       "quote": "yfinance",
       "ohlcv": "yfinance",
@@ -158,7 +158,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-16T12:49:59.091435"
+    "last_verified_at": "2026-12-17T07:42:19.832371"
   },
   "hk3033": {
     "price": 3.4839999675750732,
@@ -181,6 +181,6 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-16T12:50:02.528289"
+    "last_verified_at": "2026-12-17T07:42:23.336869"
   }
 }
