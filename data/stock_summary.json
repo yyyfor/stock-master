@@ -1,13 +1,13 @@
 {
   "tencent": {
-    "price": 344.0,
-    "change_pct": -1.5455048628547527,
-    "market_cap": "$3097B",
-    "pe_ratio": 10.310865,
-    "technical_rating": "Sell",
-    "rsi": 49.15824863929536,
-    "volatility": 27.012891961656056,
-    "52w_high": 451.6000061035156,
+    "price": 362.79998779296875,
+    "change_pct": 5.281480373504685,
+    "market_cap": "$3266B",
+    "pe_ratio": 10.874366,
+    "technical_rating": "Hold",
+    "rsi": 64.22765639654034,
+    "volatility": 32.41812817652959,
+    "52w_high": 441.0,
     "52w_low": 334.3999938964844,
     "source": {
       "quote": "yfinance",
@@ -20,17 +20,17 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-22T07:53:07.045320"
+    "last_verified_at": "2026-12-23T07:45:07.939882"
   },
   "alibaba": {
-    "price": 81.44999694824219,
-    "change_pct": -3.552397996933787,
-    "market_cap": "$1622B",
-    "pe_ratio": 9.0830555,
+    "price": 84.19999694824219,
+    "change_pct": 3.3128796910947083,
+    "market_cap": "$1675B",
+    "pe_ratio": 9.384152,
     "technical_rating": "Sell",
-    "rsi": 34.51327154797967,
-    "volatility": 37.11505234556658,
-    "52w_high": 114.80000305175781,
+    "rsi": 44.61943329404494,
+    "volatility": 38.39573115969894,
+    "52w_high": 110.5,
     "52w_low": 80.55000305175781,
     "source": {
       "quote": "yfinance",
@@ -43,16 +43,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-22T07:53:10.602600"
+    "last_verified_at": "2026-12-23T07:45:11.327739"
   },
   "xiaomi": {
-    "price": 24.479999542236328,
-    "change_pct": -0.8906931737152849,
-    "market_cap": "$629B",
-    "pe_ratio": 17.245405,
+    "price": 24.780000686645508,
+    "change_pct": 1.3082649801732427,
+    "market_cap": "$637B",
+    "pe_ratio": 17.384794,
     "technical_rating": "Sell",
-    "rsi": 46.071424070669984,
-    "volatility": 38.34771925746994,
+    "rsi": 53.11355285763292,
+    "volatility": 38.80132063401942,
     "52w_high": 31.299999237060547,
     "52w_low": 23.65999984741211,
     "source": {
@@ -66,16 +66,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-22T07:53:14.203452"
+    "last_verified_at": "2026-12-23T07:45:14.723771"
   },
   "meituan": {
-    "price": 68.5999984741211,
-    "change_pct": -0.938630362280009,
-    "market_cap": "$423B",
-    "pe_ratio": 17.073841,
+    "price": 71.25,
+    "change_pct": 4.242869920438864,
+    "market_cap": "$439B",
+    "pe_ratio": 17.733398,
     "technical_rating": "Hold",
-    "rsi": 55.585096885099816,
-    "volatility": 47.35434396982171,
+    "rsi": 65.5256722348135,
+    "volatility": 49.10134402585199,
     "52w_high": 80.4000015258789,
     "52w_low": 61.45000076293945,
     "source": {
@@ -89,7 +89,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-22T07:53:17.767271"
+    "last_verified_at": "2026-12-23T07:45:18.118140"
   },
   "baidu": {
     "price": 128.2,
@@ -138,13 +138,13 @@
     "last_verified_at": "2026-05-22T09:49:10.990736"
   },
   "hsbc": {
-    "price": 121.0999984741211,
-    "change_pct": 1.2541806180077573,
-    "market_cap": "$2066B",
-    "pe_ratio": 8.161173,
-    "technical_rating": "Hold",
-    "rsi": 28.054286770663495,
-    "volatility": 21.420753791943984,
+    "price": 123.5,
+    "change_pct": 2.1505363451666777,
+    "market_cap": "$2107B",
+    "pe_ratio": 8.322914,
+    "technical_rating": "Sell",
+    "rsi": 31.168842749963346,
+    "volatility": 22.997276800829162,
     "52w_high": 159.41004943847656,
     "52w_low": 117.19999694824219,
     "source": {
@@ -158,17 +158,17 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-22T07:53:21.385364"
+    "last_verified_at": "2026-12-23T07:45:21.597240"
   },
   "hk3033": {
-    "price": 3.4719998836517334,
-    "change_pct": -0.25854820685390756,
+    "price": 3.5320000648498535,
+    "change_pct": 1.46509965636492,
     "market_cap": "$N/A",
-    "pe_ratio": 14.786483,
+    "pe_ratio": 15.04201,
     "technical_rating": "Hold",
-    "rsi": 45.49355476594297,
-    "volatility": 30.286604579283527,
-    "52w_high": 4.354000091552734,
+    "rsi": 51.7716662927687,
+    "volatility": 30.59765519073422,
+    "52w_high": 4.28000020980835,
     "52w_low": 3.313999891281128,
     "source": {
       "quote": "yfinance",
@@ -181,6 +181,6 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-22T07:53:24.894988"
+    "last_verified_at": "2026-12-23T07:45:24.967874"
   }
 }
