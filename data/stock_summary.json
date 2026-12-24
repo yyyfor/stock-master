@@ -20,13 +20,13 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-24T07:48:20.786322"
+    "last_verified_at": "2026-12-24T15:52:33.006101"
   },
   "alibaba": {
     "price": 83.75,
     "change_pct": -0.11925876677500073,
     "market_cap": "$1667B",
-    "pe_ratio": 9.339545,
+    "pe_ratio": 9.3766985,
     "technical_rating": "Sell",
     "rsi": 50.0,
     "volatility": 27.85682634918711,
@@ -43,13 +43,13 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-24T07:48:24.115541"
+    "last_verified_at": "2026-12-24T15:52:36.321607"
   },
   "xiaomi": {
     "price": 25.280000686645508,
     "change_pct": 2.348177756238381,
     "market_cap": "$649B",
-    "pe_ratio": 17.735577,
+    "pe_ratio": 17.80898,
     "technical_rating": "Hold",
     "rsi": 61.37183742649912,
     "volatility": 35.663086605261434,
@@ -66,7 +66,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": false,
-    "last_verified_at": "2026-12-24T07:48:27.507559"
+    "last_verified_at": "2026-12-24T15:52:39.614029"
   },
   "meituan": {
     "price": 71.3499984741211,
@@ -89,7 +89,7 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-24T07:48:30.834332"
+    "last_verified_at": "2026-12-24T15:52:42.916450"
   },
   "baidu": {
     "price": 128.2,
@@ -158,16 +158,16 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-24T07:48:34.339727"
+    "last_verified_at": "2026-12-24T15:52:46.255990"
   },
   "hk3033": {
     "price": 3.5460000038146973,
-    "change_pct": 1.6628465921316944,
+    "change_pct": 0.6814289869735592,
     "market_cap": "$N/A",
     "pe_ratio": 15.101633,
     "technical_rating": "Hold",
-    "rsi": 58.43881092500377,
-    "volatility": 29.27464879213118,
+    "rsi": 61.013205448547275,
+    "volatility": 28.822972337795765,
     "52w_high": 4.271999835968018,
     "52w_low": 3.313999891281128,
     "source": {
@@ -181,6 +181,6 @@
       "fundamentals": 0.8
     },
     "is_estimated": true,
-    "last_verified_at": "2026-12-24T07:48:37.797090"
+    "last_verified_at": "2026-12-24T15:52:49.514099"
   }
 }
